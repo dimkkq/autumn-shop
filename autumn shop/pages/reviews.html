@@ -4,7 +4,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ямайка</title>
+    <title>Отзывы о худи «Закат» — Ямайка</title>
+    <meta name="description" content="Отзывы покупателей о худи «Закат»: рейтинг 4,9, фотографии и советы по размеру.">
     <link rel="stylesheet" href="../css/main.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -13,197 +14,270 @@
 </head>
 
 <body>
-    <header>
-        <div class="header-cnt">
-            <nav>
-                <a href="" class="burger-btn"></a>
-                <a href="../pages/catalog.html">Каталог</a>
-                <a href="../pages/404.html">Новинки</a>
-                <a href="../pages/about.html">О нас</a>
+    <header class="site-header">
+        <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Открыть меню">
+        <div class="container header__inner">
+            <label for="nav-toggle" class="nav-burger" aria-hidden="true">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+            <nav class="header__nav" aria-label="Основная навигация">
+                <a href="catalog.html">Каталог</a>
+                <a href="index.html#new-arrivals">Новинки</a>
+                <a href="about.html">О нас</a>
             </nav>
-            <div class="logo">
-                <a href="../pages/index.html">Ямайка</a>
+            <a href="index.html" class="logo" aria-label="Ямайка — на главную">
+                <img src="../img/logo.svg" alt="" width="24" height="31">
+                Ямайка
+            </a>
+            <div class="header__actions">
+                <form class="header-search" action="catalog.html" method="get" role="search">
+                    <label class="visually-hidden" for="search-header">Поиск по каталогу</label>
+                    <input id="search-header" type="search" name="q" placeholder="Поиск...">
+                    <button type="submit" aria-label="Найти"><img src="../img/search.svg" alt="" width="16" height="16"></button>
+                </form>
+                <a href="favorites.html" class="header-icon" aria-label="Избранное" title="Избранное">
+                    <img src="../img/heart.svg" alt="" width="22" height="22">
+                </a>
+                <a href="cart.html" class="header-icon" aria-label="Корзина" title="Корзина">
+                    <img src="../img/shopping-bag.svg" alt="" width="22" height="22">
+                </a>
+                <a href="profile.html" class="header-icon" aria-label="Личный кабинет" title="Личный кабинет">
+                    <img src="../img/user-round.svg" alt="" width="22" height="22">
+                </a>
             </div>
-            <div class="search">
-                <div class="input-icon">
-                    <input type="text" placeholder="Поиск...">
+        </div>
+        <div class="mobile-nav" role="dialog" aria-label="Меню сайта">
+            <label for="nav-toggle" class="mobile-nav__scrim" aria-label="Закрыть меню"></label>
+            <div class="mobile-nav__panel">
+                <div class="mobile-nav__top">
+                    <a href="index.html" class="logo" aria-label="Ямайка — на главную">
+                        <img src="../img/logo.svg" alt="" width="24" height="31">
+                        Ямайка
+                    </a>
+                    <label for="nav-toggle" class="mobile-nav__close" aria-label="Закрыть меню"></label>
                 </div>
-                <a href="../pages/favorites.html" class="fav"></a>
-                <a href="../pages/cart.html" class="cart"></a>
-                <a href="../pages/profile.html" class="profile"></a>
+                <form class="mobile-search" action="catalog.html" method="get" role="search">
+                    <label class="visually-hidden" for="search-mobile">Поиск по каталогу</label>
+                    <input id="search-mobile" type="search" name="q" placeholder="Поиск по каталогу...">
+                    <button type="submit" aria-label="Найти"><img src="../img/search.svg" alt="" width="16" height="16"></button>
+                </form>
+                <nav class="mobile-nav__links" aria-label="Мобильная навигация">
+                    <a href="catalog.html">Каталог <img src="../img/arrowrt.svg" alt="" width="16" height="16"></a>
+                    <a href="index.html#new-arrivals">Новинки <img src="../img/arrowrt.svg" alt="" width="16" height="16"></a>
+                    <a href="about.html">О нас <img src="../img/arrowrt.svg" alt="" width="16" height="16"></a>
+                    <a href="reviews.html">Отзывы <img src="../img/arrowrt.svg" alt="" width="16" height="16"></a>
+                    <a href="favorites.html">Избранное <img src="../img/arrowrt.svg" alt="" width="16" height="16"></a>
+                    <a href="profile.html">Личный кабинет <img src="../img/arrowrt.svg" alt="" width="16" height="16"></a>
+                </nav>
+                <div class="mobile-nav__footer">
+                    <p>Будем на связи</p>
+                    <a href="tel:+79991234567">+7 (999) 123-45-67</a>
+                    <a href="mailto:hello@jamaica.ru">hello@jamaica.ru</a>
+                </div>
             </div>
         </div>
     </header>
+
     <main class="reviews-page">
-        <div class="breadcrumbs">
-            <a href="">Главная</a>
-            <p>/</p>
-            <a href="">Худи «Закат»</a>
-            <p>/</p>
-            <a href="">Отзывы</a>
-        </div>
+        <nav class="breadcrumbs" aria-label="Навигация по сайту">
+            <a href="index.html">Главная</a>
+            <span class="breadcrumbs__sep" aria-hidden="true">/</span>
+            <a href="product.html">Худи «Закат»</a>
+            <span class="breadcrumbs__sep" aria-hidden="true">/</span>
+            <span class="breadcrumbs__current" aria-current="page">Отзывы</span>
+        </nav>
+
         <div class="page-heading">
             <p>Проверено покупателями</p>
-            <p>Отзывы о худи «Закат»</p>
-            <p>Честные впечатления, фотографии и подсказки по размеру от тех, кто уже<br>носит Ямайку.</p>
+            <h1>Отзывы о худи «Закат»</h1>
+            <p>Честные впечатления, фотографии и подсказки по размеру от тех, кто уже носит Ямайку.</p>
         </div>
-        <div class="review-summary">
-            <img src="../img/Product photo (2).png" alt="">
-            <div class="rev-product-info">
-                <p class="product">Худи «Закат»</p>
-                <p class="price">7 490 ₽</p>
-                <div class="rev-rating">
-                    <p class="stars">★★★★★</p>
-                    <p>4,9</p>
-                    <p>128 отзывов</p>
+
+        <section class="review-summary" aria-label="Сводка по отзывам">
+            <div class="review-summary__product">
+                <img class="review-summary__photo" src="../img/Product photo (2).png" alt="Худи «Закат»" width="150" height="180">
+                <div class="rev-product-info">
+                    <p class="rev-product-info__name">Худи «Закат»</p>
+                    <p class="rev-product-info__price">7 490 ₽</p>
+                    <div class="rev-rating">
+                        <span class="stars" aria-hidden="true">★★★★★</span>
+                        <span class="rev-rating__score">4,9</span>
+                        <a class="rev-rating__count" href="#reviews-list">128 отзывов</a>
+                    </div>
+                    <p class="rev-product-info__rec">96% рекомендуют товар</p>
                 </div>
-                <p>96% рекомендуют товар</p>
             </div>
+
             <div class="average-rating">
-                <p>4,9</p>
-                <p>★★★★★</p>
-                <p>128 отзывов</p>
+                <p class="average-rating__value">4,9</p>
+                <p class="average-rating__stars" aria-label="Средняя оценка 4,9 из 5">★★★★★</p>
+                <p class="average-rating__count">128 отзывов</p>
             </div>
-            <div class="rating-bars">
-                <div class="ratingrow">
-                    <p>5 ★</p>
-                    <div class="track">
-                        <div class="fill p92"></div>
-                    </div>
-                    <p>92%</p>
+
+            <div class="rating-bars" aria-label="Распределение оценок">
+                <div class="ratingrow" aria-label="5 звёзд — 92%">
+                    <p aria-hidden="true">5 ★</p>
+                    <div class="track" aria-hidden="true"><div class="fill p92"></div></div>
+                    <p aria-hidden="true">92%</p>
                 </div>
-                <div class="ratingrow">
-                    <p>4 ★</p>
-                    <div class="track">
-                        <div class="fill p6"></div>
-                    </div>
-                    <p>6%</p>
+                <div class="ratingrow" aria-label="4 звезды — 6%">
+                    <p aria-hidden="true">4 ★</p>
+                    <div class="track" aria-hidden="true"><div class="fill p6"></div></div>
+                    <p aria-hidden="true">6%</p>
                 </div>
-                <div class="ratingrow">
-                    <p>3 ★</p>
-                    <div class="track">
-                        <div class="fill p2"></div>
-                    </div>
-                    <p>2%</p>
+                <div class="ratingrow" aria-label="3 звезды — 2%">
+                    <p aria-hidden="true">3 ★</p>
+                    <div class="track" aria-hidden="true"><div class="fill p2"></div></div>
+                    <p aria-hidden="true">2%</p>
                 </div>
-                <div class="ratingrow">
-                    <p>2 ★</p>
-                    <div class="track">
-                        <div class="fill p0"></div>
-                    </div>
-                    <p>0%</p>
+                <div class="ratingrow" aria-label="2 звезды — 0%">
+                    <p aria-hidden="true">2 ★</p>
+                    <div class="track" aria-hidden="true"><div class="fill p0"></div></div>
+                    <p aria-hidden="true">0%</p>
                 </div>
-                <div class="ratingrow">
-                    <p>1 ★</p>
-                    <div class="track">
-                        <div class="fill p0"></div>
-                    </div>
-                    <p>0%</p>
+                <div class="ratingrow" aria-label="1 звезда — 0%">
+                    <p aria-hidden="true">1 ★</p>
+                    <div class="track" aria-hidden="true"><div class="fill p0"></div></div>
+                    <p aria-hidden="true">0%</p>
                 </div>
             </div>
-            <button>Написать отзыв</button>
-        </div>
+
+            <a class="btn btn--primary review-summary__cta" href="404.html">Написать отзыв</a>
+        </section>
+
         <div class="review-controls">
-            <div class="review-filters">
-                <button class="selected">Все 128</button>
-                <button>С фото 42</button>
-                <button>Мой размер</button>
-            </div>
-            <select name="" id="">
-                <option value="">Сначала полезные</option>
-            </select>
-        </div>
-        <div class="review-list">
-            <div class="review">
-                <img src="../img/AvatarMK.png" alt="">
-                <div class="review-body">
-                    <div class="review-meta">
-                        <div class="author">
-                            <p>Мария К.</p>
-                            <p>✓ Подтверждённая покупка · размер M</p>
-                        </div>
-                        <p class="review-date">24 сентября 2026</p>
-                    </div>
-                    <p class="stars">★★★★★</p>
-                    <p class="title">Цвет — просто восторг</p>
-                    <p class="review-text">Худи плотное, но не тяжёлое. После стирки не село, цвет остался таким же ярким. На рост 168 размер M сидит свободно, как на фото.</p>
-                    <div class="review-photos">
-                        <img src="../img/Photoreview1.png" alt="">
-                        <img src="../img/Photoreview1.png" alt="">
-                    </div>
-                    <p class="helpful">Был ли отзыв полезен?   ♡ Да, 18</p>
-                </div>
-            </div>
-            <div class="review">
-                <img src="../img/AvatarMK.png" alt="">
-                <div class="review-body">
-                    <div class="review-meta">
-                        <div class="author">
-                            <p>Мария К.</p>
-                            <p>✓ Подтверждённая покупка · размер M</p>
-                        </div>
-                        <p class="review-date">24 сентября 2026</p>
-                    </div>
-                    <p class="stars">★★★★★</p>
-                    <p class="title">Цвет — просто восторг</p>
-                    <p class="review-text">Худи плотное, но не тяжёлое. После стирки не село, цвет остался таким же ярким. На рост 168 размер M сидит свободно, как на фото.</p>
-                    <p class="helpful">Был ли отзыв полезен?   ♡ Да, 18</p>
-                </div>
-            </div>
-            <div class="review">
-                <img src="../img/AvatarMK.png" alt="">
-                <div class="review-body">
-                    <div class="review-meta">
-                        <div class="author">
-                            <p>Мария К.</p>
-                            <p>✓ Подтверждённая покупка · размер M</p>
-                        </div>
-                        <p class="review-date">24 сентября 2026</p>
-                    </div>
-                    <p class="stars">★★★★★</p>
-                    <p class="title">Цвет — просто восторг</p>
-                    <p class="review-text">Худи плотное, но не тяжёлое. После стирки не село, цвет остался таким же ярким. На рост 168 размер M сидит свободно, как на фото.</p>
-                    <div class="review-photos">
-                        <img src="../img/Photoreview1.png" alt="">
-                        <img src="../img/Photoreview1.png" alt="">
-                    </div>
-                    <p class="helpful">Был ли отзыв полезен?   ♡ Да, 18</p>
-                </div>
+            <fieldset class="review-filters">
+                <legend class="visually-hidden">Фильтр отзывов</legend>
+                <label class="chip-radio"><input type="radio" name="review-filter" value="all" checked><span>Все 128</span></label>
+                <label class="chip-radio"><input type="radio" name="review-filter" value="photo"><span>С фото 42</span></label>
+                <label class="chip-radio"><input type="radio" name="review-filter" value="size"><span>Мой размер</span></label>
+            </fieldset>
+            <div class="review-sort">
+                <label class="visually-hidden" for="review-sort">Сортировка отзывов</label>
+                <select class="select" id="review-sort" name="sort">
+                    <option value="useful" selected>Сначала полезные</option>
+                    <option value="new">Сначала новые</option>
+                    <option value="high">Сначала с высокой оценкой</option>
+                    <option value="low">Сначала с низкой оценкой</option>
+                </select>
             </div>
         </div>
-        <button class="more-reviews">Показать ещё отзывы</button>
+
+        <div class="review-list" id="reviews-list">
+                <article class="review">
+                    <img src="../img/AvatarMK.png" alt="Мария К." width="48" height="48">
+                    <div class="review__body">
+                        <div class="review__meta">
+                            <div class="review__author">
+                                <strong>Мария К.</strong>
+                                <span>✓ Подтверждённая покупка · размер M</span>
+                            </div>
+                            <p class="review__date">24 сентября 2026</p>
+                        </div>
+                        <p class="review__stars" aria-label="Оценка 5 из 5">★★★★★</p>
+                        <h3 class="review__title">Цвет — просто восторг</h3>
+                        <p class="review__text">Худи плотное, но не тяжёлое. После стирки не село, цвет остался таким же ярким. На рост 168 размер M сидит свободно, как на фото.</p>
+                        <div class="review__photos">
+                            <img src="../img/Photoreview1.png" alt="Фото покупателя в худи «Закат»" width="100" height="120">
+                            <img src="../img/Photoreview1.png" alt="Фото покупателя в худи «Закат» крупным планом" width="100" height="120">
+                        </div>
+                        <div class="review__helpful">
+                            <span>Был ли отзыв полезен?</span>
+                            <label class="helpful">
+                                <input type="checkbox" aria-label="Отметить отзыв полезным">
+                                <span class="helpful__btn"><span class="helpful__heart" aria-hidden="true"></span>Да, 18</span>
+                            </label>
+                        </div>
+                    </div>
+                </article>
+                <article class="review">
+                    <img src="../img/AvatarMK.png" alt="Мария К." width="48" height="48">
+                    <div class="review__body">
+                        <div class="review__meta">
+                            <div class="review__author">
+                                <strong>Мария К.</strong>
+                                <span>✓ Подтверждённая покупка · размер M</span>
+                            </div>
+                            <p class="review__date">12 сентября 2026</p>
+                        </div>
+                        <p class="review__stars" aria-label="Оценка 5 из 5">★★★★★</p>
+                        <h3 class="review__title">Цвет — просто восторг</h3>
+                        <p class="review__text">Худи плотное, но не тяжёлое. После стирки не село, цвет остался таким же ярким. На рост 168 размер M сидит свободно, как на фото.</p>
+                        <div class="review__helpful">
+                            <span>Был ли отзыв полезен?</span>
+                            <label class="helpful">
+                                <input type="checkbox" aria-label="Отметить отзыв полезным">
+                                <span class="helpful__btn"><span class="helpful__heart" aria-hidden="true"></span>Да, 18</span>
+                            </label>
+                        </div>
+                    </div>
+                </article>
+                <article class="review">
+                    <img src="../img/AvatarMK.png" alt="Мария К." width="48" height="48">
+                    <div class="review__body">
+                        <div class="review__meta">
+                            <div class="review__author">
+                                <strong>Мария К.</strong>
+                                <span>✓ Подтверждённая покупка · размер M</span>
+                            </div>
+                            <p class="review__date">2 сентября 2026</p>
+                        </div>
+                        <p class="review__stars" aria-label="Оценка 5 из 5">★★★★★</p>
+                        <h3 class="review__title">Цвет — просто восторг</h3>
+                        <p class="review__text">Худи плотное, но не тяжёлое. После стирки не село, цвет остался таким же ярким. На рост 168 размер M сидит свободно, как на фото.</p>
+                        <div class="review__photos">
+                            <img src="../img/Photoreview1.png" alt="Фото покупателя в худи «Закат»" width="100" height="120">
+                            <img src="../img/Photoreview1.png" alt="Фото покупателя в худи «Закат» крупным планом" width="100" height="120">
+                        </div>
+                        <div class="review__helpful">
+                            <span>Был ли отзыв полезен?</span>
+                            <label class="helpful">
+                                <input type="checkbox" aria-label="Отметить отзыв полезным">
+                                <span class="helpful__btn"><span class="helpful__heart" aria-hidden="true"></span>Да, 18</span>
+                            </label>
+                        </div>
+                    </div>
+                </article>
+        </div>
+
+        <a class="btn btn--outline btn--lg more-reviews" href="404.html">Показать ещё отзывы</a>
     </main>
-    <footer>
-        <div class="footer-cnt">
-            <div class="contacts">
-                <div class="links">
-                    <div class="footer-logo">
-                        <p>Ямайка</p>
-                    </div>
-                    <p class="gray">Одежда с ярким настроением для тех, кто<br> любит осень по-настоящему.</p>
+
+    <footer class="site-footer">
+        <div class="container footer__inner">
+            <div class="footer__grid">
+                <div class="footer__brand">
+                    <a href="index.html" class="logo footer-logo" aria-label="Ямайка — на главную">
+                        <img src="../img/logo-w.svg" alt="" width="24" height="31">
+                        Ямайка
+                    </a>
+                    <p>Одежда с ярким настроением для тех, кто любит осень по-настоящему.</p>
                 </div>
-                <div class="links">
-                    <p class="razdels">Покупателям</p>
-                    <a href="../pages/404.html">Доставка и оплата</a>
-                    <a href="../pages/404.html">Возврат</a>
-                    <a href="../pages/404.html">Размерная сетка</a>
+                <div class="footer__col">
+                    <h3>Покупателям</h3>
+                    <a href="404.html">Доставка и оплата</a>
+                    <a href="404.html">Возврат</a>
+                    <a href="404.html">Размерная сетка</a>
                 </div>
-                <div class="links">
-                    <p class="razdels">О бренде</p>
-                    <a href="../pages/about.html">Наша история</a>
-                    <a href="../pages/404.html">Материалы</a>
-                    <a href="../pages/404.html">Контакты</a>
+                <div class="footer__col">
+                    <h3>О бренде</h3>
+                    <a href="about.html">Наша история</a>
+                    <a href="404.html">Материалы</a>
+                    <a href="404.html">Контакты</a>
                 </div>
-                <div class="links">
-                    <p class="razdels">Будем на связи</p>
-                    <p class="gray">hello@jamaica.ru</p>
-                    <p class="gray">+7 (999) 123-45-67</p>
-                    <p class="gray">Москва, ул. Модная, 12</p>
+                <div class="footer__col footer__col--contacts">
+                    <h3>Будем на связи</h3>
+                    <a href="mailto:hello@jamaica.ru">hello@jamaica.ru</a>
+                    <a href="tel:+79991234567">+7 (999) 123-45-67</a>
+                    <p>Москва, ул. Модная, 12</p>
                 </div>
             </div>
-            <div class="line"></div>
-            <div class="copyright">
-                <p class="gray">© 2026 Ямайка. Все права защищены.</p>
+            <div class="footer__line"></div>
+            <div class="footer__bottom">
+                <p>© 2026 Ямайка. Все права защищены.</p>
+                <p>Сделано с любовью к осени</p>
             </div>
         </div>
     </footer>

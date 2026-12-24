@@ -4,7 +4,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ямайка</title>
+    <title>О нас — Ямайка</title>
+    <meta name="description" content="История бренда «Ямайка»: делаем осень ярче с 2022 года. Наши ценности, мастерская и команда.">
     <link rel="stylesheet" href="../css/main.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -13,181 +14,228 @@
 </head>
 
 <body>
-    <header>
-        <div class="header-cnt">
-            <nav>
-                <a href="" class="burger-btn"></a>
-                <a href="../pages/catalog.html">Каталог</a>
-                <a href="../pages/404.html">Новинки</a>
-                <a href="../pages/about.html">О нас</a>
+    <header class="site-header">
+        <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Открыть меню">
+        <div class="container header__inner">
+            <label for="nav-toggle" class="nav-burger" aria-hidden="true">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+            <nav class="header__nav" aria-label="Основная навигация">
+                <a href="catalog.html">Каталог</a>
+                <a href="index.html#new-arrivals">Новинки</a>
+                <a href="about.html" aria-current="page">О нас</a>
             </nav>
-            <div class="logo">
-                <a href="../pages/index.html">Ямайка</a>
+            <a href="index.html" class="logo" aria-label="Ямайка — на главную">
+                <img src="../img/logo.svg" alt="" width="24" height="31">
+                Ямайка
+            </a>
+            <div class="header__actions">
+                <form class="header-search" action="catalog.html" method="get" role="search">
+                    <label class="visually-hidden" for="search-header">Поиск по каталогу</label>
+                    <input id="search-header" type="search" name="q" placeholder="Поиск...">
+                    <button type="submit" aria-label="Найти"><img src="../img/search.svg" alt="" width="16" height="16"></button>
+                </form>
+                <a href="favorites.html" class="header-icon" aria-label="Избранное" title="Избранное">
+                    <img src="../img/heart.svg" alt="" width="22" height="22">
+                </a>
+                <a href="cart.html" class="header-icon" aria-label="Корзина" title="Корзина">
+                    <img src="../img/shopping-bag.svg" alt="" width="22" height="22">
+                </a>
+                <a href="profile.html" class="header-icon" aria-label="Личный кабинет" title="Личный кабинет">
+                    <img src="../img/user-round.svg" alt="" width="22" height="22">
+                </a>
             </div>
-            <div class="search">
-                <div class="input-icon">
-                    <input type="text" placeholder="Поиск...">
+        </div>
+        <div class="mobile-nav" role="dialog" aria-label="Меню сайта">
+            <label for="nav-toggle" class="mobile-nav__scrim" aria-label="Закрыть меню"></label>
+            <div class="mobile-nav__panel">
+                <div class="mobile-nav__top">
+                    <a href="index.html" class="logo" aria-label="Ямайка — на главную">
+                        <img src="../img/logo.svg" alt="" width="24" height="31">
+                        Ямайка
+                    </a>
+                    <label for="nav-toggle" class="mobile-nav__close" aria-label="Закрыть меню"></label>
                 </div>
-                <a href="../pages/favorites.html" class="fav"></a>
-                <a href="../pages/cart.html" class="cart"></a>
-                <a href="../pages/profile.html" class="profile"></a>
+                <form class="mobile-search" action="catalog.html" method="get" role="search">
+                    <label class="visually-hidden" for="search-mobile">Поиск по каталогу</label>
+                    <input id="search-mobile" type="search" name="q" placeholder="Поиск по каталогу...">
+                    <button type="submit" aria-label="Найти"><img src="../img/search.svg" alt="" width="16" height="16"></button>
+                </form>
+                <nav class="mobile-nav__links" aria-label="Мобильная навигация">
+                    <a href="catalog.html">Каталог <img src="../img/arrowrt.svg" alt="" width="16" height="16"></a>
+                    <a href="index.html#new-arrivals">Новинки <img src="../img/arrowrt.svg" alt="" width="16" height="16"></a>
+                    <a href="about.html">О нас <img src="../img/arrowrt.svg" alt="" width="16" height="16"></a>
+                    <a href="reviews.html">Отзывы <img src="../img/arrowrt.svg" alt="" width="16" height="16"></a>
+                    <a href="favorites.html">Избранное <img src="../img/arrowrt.svg" alt="" width="16" height="16"></a>
+                    <a href="profile.html">Личный кабинет <img src="../img/arrowrt.svg" alt="" width="16" height="16"></a>
+                </nav>
+                <div class="mobile-nav__footer">
+                    <p>Будем на связи</p>
+                    <a href="tel:+79991234567">+7 (999) 123-45-67</a>
+                    <a href="mailto:hello@jamaica.ru">hello@jamaica.ru</a>
+                </div>
             </div>
         </div>
     </header>
-    <main class="about">
-        <div class="about-hero">
+
+    <main class="about-page">
+        <section class="about-hero" aria-labelledby="about-title">
             <div class="hero-copy">
-                <p>Бренд с характером</p>
-                <p>Делаем осень ярче<br>с 2022 года</p>
-                <p>Ямайка родилась из простой мысли: одежда для<br>прохладных дней не обязана быть скучной. Мы<br>соединяем комфорт, цвет и немного кошачьей<br>независимости.</p>
-                <a href="">Смотреть коллекцию</a>
+                <p class="eyebrow">Бренд с характером</p>
+                <h1 id="about-title">Делаем осень ярче<br>с 2022 года</h1>
+                <p>Ямайка родилась из простой мысли: одежда для прохладных дней не обязана быть скучной. Мы соединяем комфорт, цвет и немного кошачьей независимости.</p>
+                <a class="btn btn--primary btn--lg" href="catalog.html">Смотреть коллекцию</a>
             </div>
             <div class="hero-collage">
-                <img src="../img/Studio photo.png" alt="">
-                <div class="side-photos">
-                    <img src="../img/Detail photo.png" alt="">
-                    <img src="../img/Team photo.png" alt="">
+                <img class="hero-collage__main" src="../img/Studio photo.png" alt="Шоурум Ямайки в Москве" width="406" height="480">
+                <div class="hero-collage__side">
+                    <img src="../img/Detail photo.png" alt="Мастер вышивает кота на худи" width="210" height="232">
+                    <img src="../img/Team photo.png" alt="Команда Ямайки в мастерской" width="210" height="232">
                 </div>
             </div>
-        </div>
-        <div class="manifesto">
-            <p class="quote">«Лучше с пацанами под фонтан,<br>чем с чертями в трон».</p>
+        </section>
+
+        <section class="manifesto" aria-label="Манифест и основатели">
+            <blockquote class="quote">«Лучше с пацанами под фонтан,<br>чем с чертями в трон».</blockquote>
             <div class="founders">
-                <div class="dimkkq">
-                    <img src="../img/ляля.jpg" alt="">
+                <div class="founder">
+                    <img src="../img/ляля.jpg" alt="Дмитрий Смирнов" width="58" height="58">
                     <div class="founder-info">
                         <p>Дмитрий Смирнов</p>
                         <p>Основатель Ямайки</p>
                     </div>
                 </div>
-                <div class="k0wix">
-                    <img src="../img/k0wix.png" alt="">
+                <div class="founder">
+                    <img src="../img/k0wix.png" alt="Артемий Шарапов" width="58" height="58">
                     <div class="founder-info">
                         <p>Артемий Шарапов</p>
                         <p>Основатель Ямайки</p>
                     </div>
                 </div>
             </div>
-        </div>
-        <div class="values">
+        </section>
+
+        <section class="values" aria-labelledby="values-title">
             <div class="section-name">
-                <p>Во что мы верим</p>
+                <h2 id="values-title">Во что мы верим</h2>
                 <p>Три правила Ямайки</p>
             </div>
-            <div class="value-row">
-                <div class="value-card">
-                    <div class="icon-holder">
-                        <img src="../img/sparkles.svg" alt="">
-                    </div>
-                    <p>Цвет — это энергия</p>
+            <div class="values__grid">
+                <article class="value-card">
+                    <span class="value-card__icon"><img src="../img/sparkles.svg" alt="" width="22" height="22"></span>
+                    <h3>Цвет — это энергия</h3>
                     <p>Ищем оттенки, которые поддерживают настроение и легко дружат с гардеробом.</p>
-                </div>
-                <div class="value-card">
-                    <div class="icon-holder">
-                        <img src="../img/scissors.svg" alt="">
-                    </div>
-                    <p>Качество без пафоса</p>
+                </article>
+                <article class="value-card">
+                    <span class="value-card__icon"><img src="../img/scissors.svg" alt="" width="22" height="22"></span>
+                    <h3>Качество без пафоса</h3>
                     <p>Плотные ткани, аккуратные швы и посадка, проверенная на живых людях.</p>
-                </div>
-                <div class="value-card">
-                    <div class="icon-holder">
-                        <img src="../img/recycle.png" alt="">
-                    </div>
-                    <p>Меньше, но лучше</p>
+                </article>
+                <article class="value-card">
+                    <span class="value-card__icon"><img src="../img/recycle.png" alt="" width="20" height="20"></span>
+                    <h3>Меньше, но лучше</h3>
                     <p>Шьём небольшими тиражами и используем упаковку, которую легко переработать.</p>
-                </div>
+                </article>
             </div>
-        </div>
-        <div class="journey">
+        </section>
+
+        <section class="journey" aria-labelledby="journey-title">
             <div class="journey-info">
-                <p>Наш путь</p>
+                <h2 id="journey-title">Наш путь</h2>
                 <p>От первого принта на кухне до собственного маленького производства и сообщества по всей России.</p>
-                <img src="../img/Workshop.png" alt="">
+                <img src="../img/Workshop.png" alt="Мастерская Ямайки" width="390" height="240">
             </div>
-            <div class="timeline">
-                <div class="milestone">
-                    <div class="marker">
-                        <img src="../img/Dot.svg" alt="">
-                        <img src="../img/Line.svg" alt="">
-                    </div>
-                    <div class="milestone-copy">
-                        <p>2022</p>
-                        <p>Первый дроп</p>
+            <ol class="timeline">
+                <li class="milestone">
+                    <span class="milestone__marker">
+                        <img src="../img/Dot.svg" alt="" width="14" height="14">
+                        <span class="milestone__line" aria-hidden="true"></span>
+                    </span>
+                    <div class="milestone__copy">
+                        <p class="milestone__year">2022</p>
+                        <h3>Первый дроп</h3>
                         <p>30 футболок с нарисованным от руки котом разошлись за три дня.</p>
                     </div>
-                </div>
-                <div class="milestone">
-                    <div class="marker">
-                        <img src="../img/Dot.svg" alt="">
-                        <img src="../img/Line.svg" alt="">
-                    </div>
-                    <div class="milestone-copy">
-                        <p>2023</p>
-                        <p>Собственная мастерская</p>
+                </li>
+                <li class="milestone">
+                    <span class="milestone__marker">
+                        <img src="../img/Dot.svg" alt="" width="14" height="14">
+                        <span class="milestone__line" aria-hidden="true"></span>
+                    </span>
+                    <div class="milestone__copy">
+                        <p class="milestone__year">2023</p>
+                        <h3>Собственная мастерская</h3>
                         <p>Перестали зависеть от больших фабрик и начали тестировать каждую посадку сами.</p>
                     </div>
-                </div><div class="milestone">
-                    <div class="marker">
-                        <img src="../img/Dot.svg" alt="">
-                        <img src="../img/Line.svg" alt="">
-                    </div>
-                    <div class="milestone-copy">
-                        <p>2025</p>
-                        <p>10 000 друзей бренда</p>
+                </li>
+                <li class="milestone">
+                    <span class="milestone__marker">
+                        <img src="../img/Dot.svg" alt="" width="14" height="14">
+                        <span class="milestone__line" aria-hidden="true"></span>
+                    </span>
+                    <div class="milestone__copy">
+                        <p class="milestone__year">2025</p>
+                        <h3>10 000 друзей бренда</h3>
                         <p>Открыли доставку по всей России и провели первый офлайн-маркет.</p>
                     </div>
-                </div>
-                <div class="milestone">
-                    <div class="marker-last">
-                        <img src="../img/Dot.svg" alt="">
-                    </div>
-                    <div class="milestone-copy">
-                        <p>2026</p>
-                        <p>Новая осень</p>
+                </li>
+                <li class="milestone">
+                    <span class="milestone__marker">
+                        <img src="../img/Dot.svg" alt="" width="14" height="14">
+                    </span>
+                    <div class="milestone__copy">
+                        <p class="milestone__year">2026</p>
+                        <h3>Новая осень</h3>
                         <p>Запустили коллекцию «Осень — по нашему» — самую тёплую и смелую.</p>
                     </div>
-                </div>
-            </div>
-        </div>
-        <div class="about-callout">
+                </li>
+            </ol>
+        </section>
+
+        <section class="about-callout" aria-labelledby="callout-title">
             <div class="callout-copy">
-                <p>Хотите увидеть Ямайку вживую?</p>
+                <h2 id="callout-title">Хотите увидеть Ямайку вживую?</h2>
                 <p>Заходите в нашу мастерскую-шоурум в Москве. Можно примерить, выпить кофе и познакомиться с главным котом отдела качества.</p>
             </div>
-            <a href="">Как нас найти</a>
-        </div>
+            <a class="btn btn--light btn--lg" href="404.html">Как нас найти</a>
+        </section>
     </main>
-    <footer>
-        <div class="footer-cnt">
-            <div class="contacts">
-                <div class="links">
-                    <div class="footer-logo">
-                        <p>Ямайка</p>
-                    </div>
-                    <p class="gray">Одежда с ярким настроением для тех, кто<br> любит осень по-настоящему.</p>
+
+    <footer class="site-footer">
+        <div class="container footer__inner">
+            <div class="footer__grid">
+                <div class="footer__brand">
+                    <a href="index.html" class="logo footer-logo" aria-label="Ямайка — на главную">
+                        <img src="../img/logo-w.svg" alt="" width="24" height="31">
+                        Ямайка
+                    </a>
+                    <p>Одежда с ярким настроением для тех, кто любит осень по-настоящему.</p>
                 </div>
-                <div class="links">
-                    <p class="razdels">Покупателям</p>
-                    <a href="../pages/404.html">Доставка и оплата</a>
-                    <a href="../pages/404.html">Возврат</a>
-                    <a href="../pages/404.html">Размерная сетка</a>
+                <div class="footer__col">
+                    <h3>Покупателям</h3>
+                    <a href="404.html">Доставка и оплата</a>
+                    <a href="404.html">Возврат</a>
+                    <a href="404.html">Размерная сетка</a>
                 </div>
-                <div class="links">
-                    <p class="razdels">О бренде</p>
-                    <a href="../pages/about.html">Наша история</a>
-                    <a href="../pages/404.html">Материалы</a>
-                    <a href="../pages/404.html">Контакты</a>
+                <div class="footer__col">
+                    <h3>О бренде</h3>
+                    <a href="about.html">Наша история</a>
+                    <a href="404.html">Материалы</a>
+                    <a href="404.html">Контакты</a>
                 </div>
-                <div class="links">
-                    <p class="razdels">Будем на связи</p>
-                    <p class="gray">hello@jamaica.ru</p>
-                    <p class="gray">+7 (999) 123-45-67</p>
-                    <p class="gray">Москва, ул. Модная, 12</p>
+                <div class="footer__col footer__col--contacts">
+                    <h3>Будем на связи</h3>
+                    <a href="mailto:hello@jamaica.ru">hello@jamaica.ru</a>
+                    <a href="tel:+79991234567">+7 (999) 123-45-67</a>
+                    <p>Москва, ул. Модная, 12</p>
                 </div>
             </div>
-            <div class="line"></div>
-            <div class="copyright">
-                <p class="gray">© 2026 Ямайка. Все права защищены.</p>
+            <div class="footer__line"></div>
+            <div class="footer__bottom">
+                <p>© 2026 Ямайка. Все права защищены.</p>
+                <p>Сделано с любовью к осени</p>
             </div>
         </div>
     </footer>

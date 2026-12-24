@@ -4,7 +4,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ямайка</title>
+    <title>Худи «Закат» — Ямайка</title>
+    <meta name="description" content="Худи «Закат» из коллекции «Осень — по нашему»: плотный хлопок, свободный крой, цвет спелого апельсина.">
     <link rel="stylesheet" href="../css/main.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -13,101 +14,152 @@
 </head>
 
 <body>
-    <header>
-        <div class="header-cnt">
-            <nav>
-                <a href="" class="burger-btn"></a>
-                <a href="../pages/catalog.html">Каталог</a>
-                <a href="../pages/404.html">Новинки</a>
-                <a href="../pages/about.html">О нас</a>
+    <header class="site-header">
+        <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Открыть меню">
+        <div class="container header__inner">
+            <label for="nav-toggle" class="nav-burger" aria-hidden="true">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+            <nav class="header__nav" aria-label="Основная навигация">
+                <a href="catalog.html">Каталог</a>
+                <a href="index.html#new-arrivals">Новинки</a>
+                <a href="about.html">О нас</a>
             </nav>
-            <div class="logo">
-                <a href="../pages/index.html">Ямайка</a>
+            <a href="index.html" class="logo" aria-label="Ямайка — на главную">
+                <img src="../img/logo.svg" alt="" width="24" height="31">
+                Ямайка
+            </a>
+            <div class="header__actions">
+                <form class="header-search" action="catalog.html" method="get" role="search">
+                    <label class="visually-hidden" for="search-header">Поиск по каталогу</label>
+                    <input id="search-header" type="search" name="q" placeholder="Поиск...">
+                    <button type="submit" aria-label="Найти"><img src="../img/search.svg" alt="" width="16" height="16"></button>
+                </form>
+                <a href="favorites.html" class="header-icon" aria-label="Избранное" title="Избранное">
+                    <img src="../img/heart.svg" alt="" width="22" height="22">
+                </a>
+                <a href="cart.html" class="header-icon" aria-label="Корзина" title="Корзина">
+                    <img src="../img/shopping-bag.svg" alt="" width="22" height="22">
+                </a>
+                <a href="profile.html" class="header-icon" aria-label="Личный кабинет" title="Личный кабинет">
+                    <img src="../img/user-round.svg" alt="" width="22" height="22">
+                </a>
             </div>
-            <div class="search">
-                <div class="input-icon">
-                    <input type="text" placeholder="Поиск...">
+        </div>
+        <div class="mobile-nav" role="dialog" aria-label="Меню сайта">
+            <label for="nav-toggle" class="mobile-nav__scrim" aria-label="Закрыть меню"></label>
+            <div class="mobile-nav__panel">
+                <div class="mobile-nav__top">
+                    <a href="index.html" class="logo" aria-label="Ямайка — на главную">
+                        <img src="../img/logo.svg" alt="" width="24" height="31">
+                        Ямайка
+                    </a>
+                    <label for="nav-toggle" class="mobile-nav__close" aria-label="Закрыть меню"></label>
                 </div>
-                <a href="../pages/favorites.html" class="fav"></a>
-                <a href="../pages/cart.html" class="cart"></a>
-                <a href="../pages/profile.html" class="profile"></a>
+                <form class="mobile-search" action="catalog.html" method="get" role="search">
+                    <label class="visually-hidden" for="search-mobile">Поиск по каталогу</label>
+                    <input id="search-mobile" type="search" name="q" placeholder="Поиск по каталогу...">
+                    <button type="submit" aria-label="Найти"><img src="../img/search.svg" alt="" width="16" height="16"></button>
+                </form>
+                <nav class="mobile-nav__links" aria-label="Мобильная навигация">
+                    <a href="catalog.html">Каталог <img src="../img/arrowrt.svg" alt="" width="16" height="16"></a>
+                    <a href="index.html#new-arrivals">Новинки <img src="../img/arrowrt.svg" alt="" width="16" height="16"></a>
+                    <a href="about.html">О нас <img src="../img/arrowrt.svg" alt="" width="16" height="16"></a>
+                    <a href="reviews.html">Отзывы <img src="../img/arrowrt.svg" alt="" width="16" height="16"></a>
+                    <a href="favorites.html">Избранное <img src="../img/arrowrt.svg" alt="" width="16" height="16"></a>
+                    <a href="profile.html">Личный кабинет <img src="../img/arrowrt.svg" alt="" width="16" height="16"></a>
+                </nav>
+                <div class="mobile-nav__footer">
+                    <p>Будем на связи</p>
+                    <a href="tel:+79991234567">+7 (999) 123-45-67</a>
+                    <a href="mailto:hello@jamaica.ru">hello@jamaica.ru</a>
+                </div>
             </div>
         </div>
     </header>
+
     <main class="product-page">
-        <div class="breadcrumbs">
-            <a href="">Главная</a>
-            <p>/</p>
-            <a href="">Каталог</a>
-            <p>/</p>
-            <a href="">Худи</a>
-            <p>/</p>
-            <a href="">Закат</a>
-        </div>
+        <nav class="breadcrumbs" aria-label="Навигация по сайту">
+            <a href="index.html">Главная</a>
+            <span class="breadcrumbs__sep" aria-hidden="true">/</span>
+            <a href="catalog.html">Каталог</a>
+            <span class="breadcrumbs__sep" aria-hidden="true">/</span>
+            <a href="catalog.html">Худи</a>
+            <span class="breadcrumbs__sep" aria-hidden="true">/</span>
+            <span class="breadcrumbs__current" aria-current="page">Закат</span>
+        </nav>
+
         <div class="product-detail">
             <div class="gallery">
-                <div class="thumbnails">
-                    <img src="../img/Photo111.png" alt="">
-                    <img src="../img/Photo222.png" alt="">
-                    <img src="../img/Photo333.png" alt="">
-                </div>
+                <ul class="thumbnails" aria-label="Другие ракурсы">
+                    <li><img src="../img/Photo111.png" alt="Худи «Закат» — вид спереди" width="86" height="106"></li>
+                    <li><img src="../img/Photo222.png" alt="Худи «Закат» — вид сбоку" width="92" height="112"></li>
+                    <li><img src="../img/Photo333.png" alt="Худи «Закат» — ещё один ракурс" width="92" height="112"></li>
+                </ul>
                 <div class="main-photo">
-                    <img src="../img/Product photo (1).png" alt="">
-                    <div class="favotite">
-                        <img src="../img/heart.svg" alt="">
-                    </div>
+                    <img src="../img/Product photo (1).png" alt="Модель в худи «Закат» цвета спелого апельсина" width="612" height="660">
+                    <label class="favorite-btn product-favorite" title="Добавить в избранное">
+                        <input type="checkbox" aria-label="Добавить худи «Закат» в избранное">
+                        <img src="../img/heart.svg" alt="" width="22" height="22">
+                    </label>
                 </div>
             </div>
+
             <div class="product-purchase">
                 <div class="title-block">
                     <p class="collection">Коллекция «Осень — по нашему»</p>
-                    <p class="product-name">Худи «Закат»</p>
+                    <h1 class="product-name">Худи «Закат»</h1>
                     <div class="rating">
-                        <p>★★★★★</p>
-                        <p>4,9</p>
-                        <p>128 отзывов</p>
+                        <span class="stars" aria-hidden="true">★★★★★</span>
+                        <span class="score">4,9</span>
+                        <a class="reviews-link" href="reviews.html">128 отзывов</a>
                     </div>
                 </div>
                 <p class="price">7 490 ₽</p>
-                <p class="description">Мягкое худи свободного кроя из плотного хлопка. Тёплый оттенок спелого апельсина
-                    и вышитый кот на
-                    манжете — маленький секрет для своих.</p>
-                <div class="color-selection">
-                    <p>Цвет: Спелый апельсин</p>
+                <p class="description">Мягкое худи свободного кроя из плотного хлопка. Тёплый оттенок спелого апельсина и вышитый кот на манжете — маленький секрет для своих.</p>
+
+                <fieldset class="option-group color-selection">
+                    <legend>Цвет: <span class="color-selection__current--orange">Спелый апельсин</span><span class="color-selection__current--graphite">Графит</span><span class="color-selection__current--cream">Молочный</span></legend>
                     <div class="colors">
-                        <div></div>
-                        <div></div>
-                        <div></div>
+                        <label class="swatch" title="Спелый апельсин">
+                            <input type="radio" name="color" value="orange" checked aria-label="Спелый апельсин">
+                            <span class="swatch__dot" style="--swatch:#FB7201"></span>
+                        </label>
+                        <label class="swatch" title="Графит">
+                            <input type="radio" name="color" value="graphite" aria-label="Графит">
+                            <span class="swatch__dot" style="--swatch:#3B3A3D"></span>
+                        </label>
+                        <label class="swatch" title="Молочный">
+                            <input type="radio" name="color" value="cream" aria-label="Молочный">
+                            <span class="swatch__dot" style="--swatch:#F1E3CF"></span>
+                        </label>
                     </div>
-                </div>
-                <div class="siez-selection">
+                </fieldset>
+
+                <fieldset class="option-group size-selection">
+                    <legend class="visually-hidden">Выберите размер</legend>
                     <div class="size-heading">
                         <p>Выберите размер</p>
-                        <a href="">Таблица размеров</a>
+                        <a href="404.html">Таблица размеров</a>
                     </div>
                     <div class="sizes">
-                        <div>
-                            <p>XS</p>
-                        </div>
-                        <div>
-                            <p>S</p>
-                        </div>
-                        <div class="selected-size">
-                            <p>M</p>
-                        </div>
-                        <div>
-                            <p>L</p>
-                        </div>
-                        <div>
-                            <p>XL</p>
-                        </div>
+                        <label class="chip-radio size-option"><input type="radio" name="size" value="xs"><span>XS</span></label>
+                        <label class="chip-radio size-option"><input type="radio" name="size" value="s"><span>S</span></label>
+                        <label class="chip-radio size-option"><input type="radio" name="size" value="m" checked><span>M</span></label>
+                        <label class="chip-radio size-option"><input type="radio" name="size" value="l"><span>L</span></label>
+                        <label class="chip-radio size-option"><input type="radio" name="size" value="xl"><span>XL</span></label>
                     </div>
-                </div>
-                <button>Добавить в корзину</button>
+                </fieldset>
+
+                <a class="btn btn--primary" href="cart.html">Добавить в корзину</a>
+
                 <div class="delivery-note">
-                    <img src="../img/truck.svg" alt="">
-                    <p>Доставим по Москве завтра. Бесплатно при заказе от<br>10 000 ₽.</p>
+                    <img src="../img/truck.svg" alt="" width="22" height="22">
+                    <p>Доставим по Москве завтра. Бесплатно при заказе от 10 000 ₽.</p>
                 </div>
+
                 <div class="product-facts">
                     <div class="fact">
                         <p>Состав</p>
@@ -124,114 +176,128 @@
                 </div>
             </div>
         </div>
+
         <div class="product-promise">
             <div class="promise">
-                <img src="../img/leaf.svg" alt="">
+                <img src="../img/leaf.svg" alt="" width="44" height="44">
                 <div class="copy">
                     <p>Хлопок с сертификатом</p>
                     <p>Мягкий и дышащий</p>
                 </div>
             </div>
             <div class="promise">
-                <img src="../img/package-check.svg" alt="">
+                <img src="../img/package-check.svg" alt="" width="44" height="44">
                 <div class="copy">
                     <p>Небольшой тираж</p>
                     <p>Только 120 экземпляров</p>
                 </div>
             </div>
             <div class="promise">
-                <img src="../img/refresh-cw.svg" alt="">
+                <img src="../img/refresh-cw.svg" alt="" width="44" height="44">
                 <div class="copy">
                     <p>Лёгкий возврат</p>
                     <p>В течение 14 дней</p>
                 </div>
             </div>
         </div>
-        <div class="recommendations">
-            <div class="section-heading">
-                <p>Соберите образ</p>
+
+        <section class="recommendations" aria-labelledby="recs-title">
+            <div class="section-name">
+                <h2 id="recs-title">Соберите образ</h2>
                 <p>Ещё немного оранжевого</p>
             </div>
-            <div class="product-row">
-                <div class="product-card">
-                    <div class="product-image">
-                        <img src="../img/918763452.png" alt="">
-                        <div class="favorite">
-                            <img src="../img/heart.svg" alt="">
-                        </div>
+            <div class="product-grid product-grid--three">
+                <article class="product-card">
+                    <div class="product-card__media">
+                        <a href="product.html" aria-label="Брюки «Графит» — 6 990 ₽">
+                            <img src="../img/918763452.png" alt="Модель в брюках «Графит» и оранжевом джемпере" width="387" height="250">
+                        </a>
+                        <label class="favorite-btn" title="Добавить в избранное">
+                            <input type="checkbox" aria-label="Добавить «Брюки «Графит»» в избранное">
+                            <img src="../img/heart.svg" alt="" width="20" height="20">
+                        </label>
                     </div>
                     <div class="product-info">
                         <p>Брюки</p>
                         <div class="name-price">
-                            <p>Брюки «Графит»</p>
-                            <p>6 990 ₽</p>
+                            <a class="product-name" href="product.html">Брюки «Графит»</a>
+                            <p class="price">6 990 ₽</p>
                         </div>
                     </div>
-                </div>
-                <div class="product-card">
-                    <div class="product-image">
-                        <img src="../img/918763452.png" alt="">
-                        <div class="favorite">
-                            <img src="../img/heart.svg" alt="">
-                        </div>
-                    </div>
-                    <div class="product-info">
-                        <p>Брюки</p>
-                        <div class="name-price">
-                            <p>Брюки «Графит»</p>
-                            <p>6 990 ₽</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="product-card">
-                    <div class="product-image">
-                        <img src="../img/918763452.png" alt="">
-                        <div class="favorite">
-                            <img src="../img/heart.svg" alt="">
-                        </div>
+                </article>
+                <article class="product-card">
+                    <div class="product-card__media">
+                        <a href="product.html" aria-label="Худи «Закат» — 7 490 ₽">
+                            <img src="../img/Photo.png" alt="Модель в худи «Закат» цвета спелого апельсина" width="285" height="330">
+                        </a>
+                        <label class="favorite-btn" title="Добавить в избранное">
+                            <input type="checkbox" aria-label="Добавить «Худи «Закат»» в избранное">
+                            <img src="../img/heart.svg" alt="" width="20" height="20">
+                        </label>
                     </div>
                     <div class="product-info">
-                        <p>Брюки</p>
+                        <p>Худи</p>
                         <div class="name-price">
-                            <p>Брюки «Графит»</p>
-                            <p>6 990 ₽</p>
+                            <a class="product-name" href="product.html">Худи «Закат»</a>
+                            <p class="price">7 490 ₽</p>
                         </div>
                     </div>
-                </div>
+                </article>
+                <article class="product-card">
+                    <div class="product-card__media">
+                        <a href="product.html" aria-label="Худи «Закат» — 7 490 ₽">
+                            <img src="../img/Product photo (2).png" alt="Худи «Закат» на модели" width="150" height="180">
+                        </a>
+                        <label class="favorite-btn" title="Добавить в избранное">
+                            <input type="checkbox" aria-label="Добавить «Худи «Закат»» в избранное">
+                            <img src="../img/heart.svg" alt="" width="20" height="20">
+                        </label>
+                    </div>
+                    <div class="product-info">
+                        <p>Худи</p>
+                        <div class="name-price">
+                            <a class="product-name" href="product.html">Худи «Закат»</a>
+                            <p class="price">7 490 ₽</p>
+                        </div>
+                    </div>
+                </article>
             </div>
-        </div>
+        </section>
     </main>
-    <footer>
-        <div class="footer-cnt">
-            <div class="contacts">
-                <div class="links">
-                    <div class="footer-logo">
-                        <p>Ямайка</p>
-                    </div>
-                    <p class="gray">Одежда с ярким настроением для тех, кто<br> любит осень по-настоящему.</p>
+
+    <footer class="site-footer">
+        <div class="container footer__inner">
+            <div class="footer__grid">
+                <div class="footer__brand">
+                    <a href="index.html" class="logo footer-logo" aria-label="Ямайка — на главную">
+                        <img src="../img/logo-w.svg" alt="" width="24" height="31">
+                        Ямайка
+                    </a>
+                    <p>Одежда с ярким настроением для тех, кто любит осень по-настоящему.</p>
                 </div>
-                <div class="links">
-                    <p class="razdels">Покупателям</p>
-                    <a href="../pages/404.html">Доставка и оплата</a>
-                    <a href="../pages/404.html">Возврат</a>
-                    <a href="../pages/404.html">Размерная сетка</a>
+                <div class="footer__col">
+                    <h3>Покупателям</h3>
+                    <a href="404.html">Доставка и оплата</a>
+                    <a href="404.html">Возврат</a>
+                    <a href="404.html">Размерная сетка</a>
                 </div>
-                <div class="links">
-                    <p class="razdels">О бренде</p>
-                    <a href="../pages/about.html">Наша история</a>
-                    <a href="../pages/404.html">Материалы</a>
-                    <a href="../pages/404.html">Контакты</a>
+                <div class="footer__col">
+                    <h3>О бренде</h3>
+                    <a href="about.html">Наша история</a>
+                    <a href="404.html">Материалы</a>
+                    <a href="404.html">Контакты</a>
                 </div>
-                <div class="links">
-                    <p class="razdels">Будем на связи</p>
-                    <p class="gray">hello@jamaica.ru</p>
-                    <p class="gray">+7 (999) 123-45-67</p>
-                    <p class="gray">Москва, ул. Модная, 12</p>
+                <div class="footer__col footer__col--contacts">
+                    <h3>Будем на связи</h3>
+                    <a href="mailto:hello@jamaica.ru">hello@jamaica.ru</a>
+                    <a href="tel:+79991234567">+7 (999) 123-45-67</a>
+                    <p>Москва, ул. Модная, 12</p>
                 </div>
             </div>
-            <div class="line"></div>
-            <div class="copyright">
-                <p class="gray">© 2026 Ямайка. Все права защищены.</p>
+            <div class="footer__line"></div>
+            <div class="footer__bottom">
+                <p>© 2026 Ямайка. Все права защищены.</p>
+                <p>Сделано с любовью к осени</p>
             </div>
         </div>
     </footer>
